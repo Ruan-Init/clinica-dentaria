@@ -1,37 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🦷 Clínica Dentária Sorriso Perfeito
 
-## Getting Started
+Landing page de uma clínica odontológica, feita com **Next.js 15**, **React**, **TypeScript** e **Tailwind CSS**.
 
-First, run the development server:
+🌐 **Demo online:** https://clinica-dentaria-ruan-inits-projects.vercel.app
+
+## ✨ O que o site tem
+
+- **Hero** — banner com a chamada *"Seu Sorriso, Nossa Prioridade"* e botão para agendar consulta
+- **Serviços** — Limpeza, Clareamento, Ortodontia e Implantes
+- **Sobre nós** — apresentação da clínica
+- **Contato** — formulário de contato
+- **Rodapé** — endereço, telefone, e-mail e redes sociais
+
+> Os dados de endereço, telefone e e-mail exibidos no site são exemplos (Rua Exemplo, 123 — São Paulo/SP). O formulário de contato é apenas visual: não há envio de e-mail configurado.
+
+## 🛠️ Tecnologias
+
+- [Next.js 15](https://nextjs.org/) (App Router)
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS 3](https://tailwindcss.com/)
+
+## 🚀 Como rodar
+
+### Pré-requisitos
+
+- Node.js 18+ e npm
+
+### Passos
 
 ```bash
+# Clone o repositório
+git clone https://github.com/Ruan-Init/clinica-dentaria.git
+cd clinica-dentaria
+
+# Instale as dependências
+npm install
+
+# Rode em modo de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000) no navegador.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Outros scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run build` — gera o build de produção
+- `npm start` — roda o build de produção
+- `npm run lint` — verificação com ESLint
 
-## Learn More
+## 📁 Estrutura do projeto
 
-To learn more about Next.js, take a look at the following resources:
+```text
+clinica-dentaria/
+├── app/
+│   ├── globals.css     # Estilos globais (Tailwind)
+│   ├── layout.tsx      # Layout raiz
+│   └── page.tsx        # Página única (landing page)
+├── public/
+│   ├── banner.jpg      # Imagem do hero
+│   └── logo.png        # Logo da clínica
+├── package.json
+└── tailwind.config.ts
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📝 Licença
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# clinica-dentaria
+Projeto pessoal / de demonstração.
